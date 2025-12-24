@@ -1,0 +1,16 @@
+{
+  "name": "dummy-static-server",
+  "version": "1.0.0",
+  "description": "A simple Node.js server serving multiple HTML pages",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["nodejs", "express", "static", "html"],
+  "author": "",
+  "license": "MIT"
+}
